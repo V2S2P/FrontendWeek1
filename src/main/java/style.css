@@ -1,0 +1,15 @@
+.mydiv {
+    width: 80px;
+    height: 80px;
+    margin: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+/* classes used after button click */
+.red { background-color: red; }
+.blue { background-color: blue; }
+.green { background-color: green; }
